@@ -12,7 +12,7 @@ We are using custom Gutenberg blocks to provide a friendly, accessible authoring
 
 ## User testing authoring
 
-We have run our two cannabis team stakeholders through our custom Gutenberg blocks editing process. They were able to edit the homepage content using element close to final designs. Feedback was positive about the usability of the experience. 
+We have run our two cannabis team stakeholders through our custom Gutenberg blocks editing process. They were able to edit the homepage using elements close to final designs. Feedback was positive about the usability of the experience. 
 
 The custom Gutenberg blocks differ from other WordPress authoring approaches because they impose design constraints. Feedback on this was also positive some emphatically so because of authoring efficiency and visitor facing UI consistency.
 
