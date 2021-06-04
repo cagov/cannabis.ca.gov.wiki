@@ -10,6 +10,16 @@ This project is being used to bootstrap the <a href="https://github.com/cagov/de
 
 We are using custom Gutenberg blocks to provide a friendly, accessible authoring environment with design constraints. <a href="https://github.com/cagov/ca-design-system-gutenberg-blocks">custom blocks repo</a>
 
+## Changes from previous state WordPress authoring
+
+State sites run by the centrally managed WordPress team use the 3rd party plugin divi to create and customize their own layouts. There are many centrally created elements but site owners are free to make any customizations to these or design their own.
+
+We are choosing to focus on custom Gutenberg blocks instead of divi for custom layouts on the cannabis site. We hope this will help with the following issues:
+- The divi tool authoring experience has many accessibility problems, core Gutenberg and custom blocks that leverage that UI provide an accessible authoring experience.
+- The divi tool comes with its own code weight, including javascript, css and additional DOM structure some of which cause accessibility violations for end users that have to be mitigated by the state engineers managing this platform. With custom Gutenberg blocks we have tighter control over the code delivered to site visitors so we can match our design system elements.
+
+The choice to focus on custom Gutenberg blocks does not exclude divi as an option. It is still available for use on any specific page, post or even as an element on a page that also contains Gutenberg blocks.
+
 ## User testing authoring
 
 We have run our two cannabis team stakeholders through our custom Gutenberg blocks editing process. They were able to edit the homepage using elements close to final designs. Feedback was positive about the usability of the experience. 
