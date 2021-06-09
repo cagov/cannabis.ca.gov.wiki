@@ -33,3 +33,20 @@ Production WordPress environment is being setup
 ## Airtable
 
 Content and components are being tracked in airtable
+
+## Local development
+
+In order to run WordPress locally with similar configuration to production site you'll need to run a WordPress install either with 
+- <a href="https://www.mamp.info/en/mac/">MAMP<a>
+or
+- <a href="https://hub.docker.com/u/cawebpublishing">CAWeb docker image</a>
+
+You'll also need:
+- The latest version of the theme currently in the dev branch of <a href="https://github.com/CA-CODE-Works/CAWeb">theme repo</a>
+- The divi plugin (Check with Aaron, Chach or Danny)
+
+When those are installed locally you can install the <a href="https://github.com/cagov/ca-design-system-gutenberg-blocks/releases">latest release<a> or main branch of our custom blocks plugin from the <a href="https://github.com/cagov/ca-design-system-gutenberg-blocks">blocks repo</a>
+
+Then you will need the CSS overrides for the theme that Konstantin is developing. He is checking these into the <a href="https://github.com/cagov/cannabis.ca.gov/tree/main/src/css">canabis repo src/css</a>. You can apply these to your site by adding the file via the CAWeb options config custom css tab file insert and the manual file content into the textarea.
+
+Those steps will give your local environment a close approximation of production.
