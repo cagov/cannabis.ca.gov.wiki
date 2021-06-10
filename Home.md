@@ -49,7 +49,7 @@ When those are installed locally you can install the <a href="https://github.com
 
 Then you will need the CSS overrides for the theme that Konstantin is developing. He is checking these into the <a href="https://github.com/cagov/cannabis.ca.gov/tree/main/src/css">canabis repo src/css</a>. You can apply these to your site by adding the file via the CAWeb options config custom css tab file insert and the manual file content into the textarea.
 
-Also, in CAWeb options make sure that Menu Home Link feature is turned on. That will display "State of California" text in the official header.
+Also, in CAWeb options in the Utility Header tab make sure that "Home Link" feature is turned on. That will display "State of California" text in the official header.
 
 Site logo can be added via CAWeb option in Page Header tab. (To obtain the site logo check with Konstantin or Adam).
 
