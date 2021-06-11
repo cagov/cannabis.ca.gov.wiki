@@ -56,10 +56,12 @@ Site logo can be added via CAWeb option in Page Header tab. (To obtain the site 
 You need to activate Google translate feature via CaWeb option in Google tab. Just select "standard" radio button.
 
 To activate Google Search you need to open up Google tab in CAWeb option and enter "Search Engine ID". Also, you will need to add following JavaScript into the Cutsom JS "Manual JS" textarea, this script will make search bar visible on all pages. 
+
 `// This is to make sure the featured search is visible and displayed correctly
 $( document ).ready(function() {
     $(".navigation-search").addClass("full-width-nav container");
     $("#head-search").addClass("featured-search");
 });` 
+
 
 Those steps will give your local environment a close approximation of production.
