@@ -57,11 +57,17 @@ You need to activate Google translate feature via CaWeb option in Google tab. Ju
 
 To activate Google Search you need to open up Google tab in CAWeb option and enter "Search Engine ID". Also, you will need to add following JavaScript into the Cutsom JS "Manual JS" textarea, this script will make search bar visible on all pages. 
 
-`// This is to make sure the featured search is visible and displayed correctly
+`
+// This is to make sure the featured search is visible and displayed correctly
+
 $( document ).ready(function() {
+
     $(".navigation-search").addClass("full-width-nav container");
+
     $("#head-search").addClass("featured-search");
-});` 
+
+});
+` 
 
 
 Those steps will give your local environment a close approximation of production.
