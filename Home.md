@@ -59,7 +59,7 @@ To activate Google Search you need to open up Google tab in CAWeb option and ent
 
 ### Footer menu
 
-When creating footer menu in CAWeb Options the first link should be ca.gov logo link. So, when creating that link in the navigation label field you need to add following code `<span class="sr-only">ca.gov</span>`, class "sr-only" will make sure that link's text will be invisible but readable but the screen readers.
+When creating footer menu in CAWeb Options the first link should be ca.gov logo link. So, when creating that link in the "Navigation Label" field you need to add following code `<span class="sr-only">ca.gov</span>`, class "sr-only" will make sure that link's text will be invisible but readable but the screen readers.
 
 
 
