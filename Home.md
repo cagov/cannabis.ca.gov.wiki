@@ -57,6 +57,10 @@ You need to activate Google translate feature via CaWeb option in Google tab. Ju
 
 To activate Google Search you need to open up Google tab in CAWeb option and enter "Search Engine ID". Also, you will need to add manual-caweb JavaScript code into the Custom JS "Manual JS" textarea. This script you can find in <a href="https://github.com/cagov/cannabis.ca.gov/tree/main/src">Cannabis repo src</a>. 
 
+### Footer menu
+
+When creating footer menu in CAWeb Options the first link should be ca.gov logo link. So, when creating that link in the navigation label field you need to add following code `<span class="sr-only">ca.gov</span>`, class "sr-only" will make sure that link's text will be invisible but readable but the screen readers.
+
 
 
 Those steps will give your local environment a close approximation of production.
