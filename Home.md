@@ -10,6 +10,8 @@ This project is being used to bootstrap the <a href="https://github.com/cagov/de
 
 We are using custom Gutenberg blocks to provide a friendly, accessible authoring environment with design constraints. <a href="https://github.com/cagov/ca-design-system-gutenberg-blocks">custom blocks repo</a>
 
+Deployment is handled by a [wordpress-to-github](https://www.npmjs.com/package/@cagov/wordpress-to-github) instance; the repository that controls it is [here](https://github.com/cagov/services-wordpress-to-github-cannabis-ca-gov).
+
 ## Changes from previous state WordPress authoring
 
 State sites run by the centrally managed WordPress team use the 3rd party plugin divi to create and customize their own layouts. There are many centrally created elements but site owners are free to make any customizations to these or design their own.
